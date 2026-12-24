@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bucket-prod-backups",
+    "public": false,
+    "encryption": true,
+    "tls_only": true,
+    "versioning": true,
+    "access_logging": true,
+    "retention_days": 90
+  },
+  {
+    "id": "bucket-old-uploads",
+    "public": true,
+    "encryption": false,
+    "tls_only": false,
+    "versioning": false,
+    "access_logging": false,
+    "retention_days": 7
+  }
+]
