@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloud-storage-exposure-auditor"
+version = "1.0.0"
+description = "Find public, unencrypted and unlogged storage before attackers do"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Sajid Hussain Raza", email = "info@cyberlegends.org"}]
+requires-python = ">=3.9"
+keywords = ["cloud-security", "storage", "s3", "azure-blob", "gcs", "cis-benchmark", "python"]
+
+[project.scripts]
+cloud-storage-exposure-auditor = "cloud_storage_exposure_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
